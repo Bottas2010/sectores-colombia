@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sectores Cuaternario y Quinario — Exposición</title>
+  <style>
+    :root{--accent:#0b63c6;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#0f172a}
+    header{background:linear-gradient(90deg,var(--accent),#1158a8); color:white; padding:40px 20px}
+    .container{max-width:980px;margin:0 auto;padding:20px}
+    h1{margin:0;font-size:clamp(1.6rem,2.8vw,2.4rem)}
+    p.lead{opacity:.95;margin-top:8px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+    .card{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 6px 20px rgba(12,20,40,.06)}
+    .small{font-size:.9rem;color:var(--muted)}
+    .badge{display:inline-block;background:rgba(255,255,255,.12);padding:6px 10px;border-radius:999px;font-weight:600}
+    .center{text-align:center}
+    @media(max-width:820px){.grid{grid-template-columns:1fr}}
+    ul{margin:8px 0 0 18px}
+    .examples{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .chip{background:#eef6ff;padding:8px 12px;border-radius:999px;font-weight:600}
+    /* Quiz */
+    .quiz-q{margin:12px 0}
+    button.btn{background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:600}
+    button.secondary{background:#eef2ff;color:#0b63c6}
+    footer{padding:28px 20px;text-align:center;color:var(--muted)}
+    .timeline{display:flex;gap:12px;flex-direction:column}
+    .timeline .item{padding:12px;border-left:4px solid var(--accent);background:linear-gradient(180deg,rgba(11,99,198,.03),transparent);border-radius:8px}
+    .video-wrap{position:relative;padding-top:56.25%;overflow:hidden;border-radius:10px}
+    .video-wrap iframe{position:absolute;left:0;top:0;width:100%;height:100%}
+    .edit-hint{font-size:.9rem;color:var(--muted);margin-top:10px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div style="display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap">
+        <div>
+          <div class="badge">Trabajo — 20 pts (+5 optativos)</div>
+          <h1>Sectores Cuaternario y Quinario</h1>
+          <p class="lead">Una página interactiva pensada para proyectar en tu exposición: definiciones, ejemplos, actividades y una mini trivia para el curso.</p>
+        </div>
+        <div style="min-width:160px;text-align:right">
+          <div class="small">Grupo: ______</div>
+          <div class="small">Integrantes: ______</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="grid">
+      <article class="card">
+        <h3>¿Qué es el sector cuaternario?</h3>
+        <p class="small">El sector cuaternario agrupa actividades relacionadas con los servicios intelectuales y de información: investigación, desarrollo tecnológico, educación avanzada, consultoría especializada y gestión de información.</p>
+        <div class="examples">
+          <span class="chip">I+D</span>
+          <span class="chip">Desarrollo de software</span>
+          <span class="chip">Investigación científica</span>
+          <span class="chip">Servicios financieros avanzados</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>¿Qué es el sector quinario?</h3>
+        <p class="small">El sector quinario incluye servicios de alto valor social y económico relacionados con la toma de decisiones, creatividad y liderazgo: administración pública de alto nivel, salud especializada, educación y actividades culturales y científicas de élite.</p>
+        <div class="examples">
+          <span class="chip">Dirección de organizaciones</span>
+          <span class="chip">Alta investigación médica</span>
+          <span class="chip">Arte y gestión cultural</span>
+        </div>
+      </article>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Ejemplos en Colombia</h3>
+      <p class="small">Estos son ejemplos reales en Colombia que se pueden usar en la exposición:</p>
+      <ul>
+        <li><strong>Universidad de los Andes</strong> — Investigación aplicada y programas de posgrado (sector cuaternario).</li>
+        <li><strong>Rappi</strong> — Empresa tecnológica líder en innovación y logística digital (sector cuaternario).</li>
+        <li><strong>Fundación Santa Fe de Bogotá</strong> — Hospital de alta complejidad, pionero en investigación médica (sector quinario).</li>
+        <li><strong>Museo del Oro</strong> — Institución cultural que preserva y difunde el patrimonio (sector quinario).</li>
+      </ul>
+    </section>
+
+    <section class="grid" style="margin-top:18px">
+      <div class="card">
+        <h3>Timeline sugerido para la exposición</h3>
+        <div class="timeline">
+          <div class="item"><strong>00:00 - 01:00</strong> Introducción y hook (por qué importa)</div>
+          <div class="item"><strong>01:00 - 03:00</strong> Explicación del sector cuaternario con ejemplos</div>
+          <div class="item"><strong>03:00 - 04:30</strong> Explicación del sector quinario con ejemplos</div>
+          <div class="item"><strong>04:30 - 05:30</strong> Caso práctico / ejemplo local</div>
+          <div class="item"><strong>05:30 - 06:00</strong> Mini trivia interactiva con el curso</div>
+          <div class="item"><strong>06:00 - 07:00</strong> Conclusión y Q&A</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Video / recurso multimedia</h3>
+        <p class="small">Inserta aquí un video de apoyo (YouTube o local). Si no tienen video, muestra una imagen o gráfico.</p>
+        <div class="video-wrap" id="videoWrap">
+          <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Video ejemplo" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Mini trivia (usa durante la exposición)</h3>
+      <div id="quiz">
+        <div class="quiz-q" data-index="0">
+          <div><strong>1.</strong> ¿Cuál sector incluye la investigación y desarrollo tecnológico?</div>
+          <div style="margin-top:8px"><button class="btn" onclick="answer(0,0)">A) Sector primario</button> <button class="secondary" onclick="answer(0,1)">B) Sector cuaternario</button></div>
+        </div>
+
+        <div class="quiz-q" data-index="1">
+          <div><strong>2.</strong> ¿Cuál actividad pertenece al sector quinario?</div>
+          <div style="margin-top:8px"><button class="btn" onclick="answer(1,0)">A) Agricultura</button> <button class="secondary" onclick="answer(1,1)">B) Dirección estratégica y cultura</button></div>
+        </div>
+
+        <div style="margin-top:12px" id="quizResult" class="small"></div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Notas para el presentador</h3>
+      <ul>
+        <li>Practiquen la transición entre secciones para que la exposición sea fluida.</li>
+        <li>Usen ejemplos locales: universidades, hospitales, empresas tecnológicas o instituciones culturales de Colombia.</li>
+        <li>Si proyectan la página, abran el quiz y pidan que los estudiantes contesten en voz alta o por chat.</li>
+      </ul>
+    </section>
+
+    <section style="margin-top:18px" class="card center">
+      <h3>¿Quieres que lo personalice?</h3>
+      <p class="small">Puedo cambiar colores, texto, agregar imágenes, o transformar esto en un archivo listo para subir a GitHub Pages.</p>
+      <div style="margin-top:12px">
+        <button class="btn" onclick="downloadHTML()">Descargar archivo .html</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    Creado para la exposición — adapta libremente. &middot; Versión editable
+  </footer>
+
+  <script>
+    const answers = [1,1];
+    let score = 0;
+    function answer(qIdx, choice){
+      const correct = answers[qIdx] === choice;
+      const el = document.querySelector(`#quiz .quiz-q[data-index=\"${qIdx}\"]`);
+      if(correct){
+        el.style.border = '2px solid #16a34a';
+        score += 1;
+      } else {
+        el.style.border = '2px solid #dc2626';
+      }
+      if(document.querySelectorAll('#quiz .quiz-q[style*="border"]').length >= answers.length){
+        document.getElementById('quizResult').innerText = `Resultado: ${score} / ${answers.length}`;
+      }
+    }
+
+    function downloadHTML(){
+      const html = document.documentElement.outerHTML;
+      const blob = new Blob([html], {type: 'text/html'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'sectores_cuaternario_quinario.html';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+  </script>
+</body>
+</html>
